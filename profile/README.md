@@ -1,9 +1,9 @@
+# e Language (IEEE 1647) Tools & Docs
+
 <picture>
   <source type="image/svg+xml" srcset="https://raw.githubusercontent.com/e1647/.github/HEAD/profile/logo/e1647-logo.svg">
-  <img src="https://raw.githubusercontent.com/e1647/.github/HEAD/profile/logo/e1647-logo.png" alt="e1647 logo: a white letter e with three colored layers behind it" width="140" align="right">
+  <img src="https://raw.githubusercontent.com/e1647/.github/HEAD/profile/logo/e1647-logo.png" alt="e1647 logo: a white letter e with three colored layers behind it" width="120" align="right">
 </picture>
-
-# e Language (IEEE 1647) Tools & Docs
 
 *e* is a [hardware verification language](https://en.wikipedia.org/wiki/E_(verification_language)), standardized as [IEEE 1647](https://standards.ieee.org/ieee/1647/7193/) and used in [Cadence Specman](https://www.cadence.com/en_US/home/tools/system-design-and-verification/simulation-and-testbench-verification/incisive-specman-elite-testbench.html). It combines aspect-oriented programming, constrained random generation and functional coverage in one language.
 
